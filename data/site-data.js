@@ -1,5 +1,5 @@
 window.FD_DATA={
- "rev": "mybsq5xr",
+ "rev": "mybss0bz",
  "contact": {
   "whatsapp": "9315966837",
   "phones": "93159 66837, 99536 22028, 84471 68070",
@@ -50,7 +50,17 @@ window.FD_DATA={
    "body": "When enquiries slow down, the first idea is often to spend more. Check these four things before you do.\n\n## Can you see where enquiries come from?\n\nIf calls, forms and WhatsApp messages are not tracked, you cannot tell which advert earned them. Set up tracking first, then judge the campaign.\n\n## Does the page match the advert?\n\nAn advert for one service should lead to a page about that service, with the phone number visible straight away. Sending everyone to the home page wastes part of every click.\n\n## How quickly do you reply?\n\nSomeone who asks three businesses for a quote often goes with the first useful answer. Time your replies for a week. Faster replies cost less than more clicks.\n\n## Do you know the cost of one good enquiry?\n\n- Divide the money spent by the number of enquiries that could really become customers\n- Compare that with what one customer is worth to you\n\nIf that sum works, raise the budget in steps and watch the same number. If it does not, fix the advert, the page or the reply time first."
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "title": "Rakesh",
+   "role": "NGO Owner",
+   "quote": "Wonderfull work, real worthy choice",
+   "day": "2026-12-31",
+   "live": true,
+   "image": "uploads/20261231-7ybt44z.jpg",
+   "slug": "rakesh"
+  }
+ ],
  "team": [
   {
    "title": "Yashraj Sharma",
