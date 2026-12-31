@@ -1,5 +1,5 @@
 window.FD_DATA={
- "rev": "start",
+ "rev": "mybskabg",
  "contact": {
   "whatsapp": "9315966837",
   "phones": "93159 66837, 99536 22028, 84471 68070",
@@ -53,8 +53,8 @@ window.FD_DATA={
  "reviews": [],
  "team": [
   {
-   "title": "Yashraj Sharma",
-   "initials": "YS",
+   "title": "Yogesh",
+   "initials": "Y",
    "role": "Data, automation and technology",
    "bio": "Data analytics, Google Sheets and Apps Script automation, MIS reporting, websites and IT support.",
    "link": "services/mis-automation.html",
